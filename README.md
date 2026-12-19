@@ -60,11 +60,11 @@ local inference with llama.cpp/Ollama, RAG pipelines, and shipping things that a
 ### 📺 YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Backend dễ hiểu #2: Cache, Queue, Deploy, Scale và lộ trình học backend](https://www.youtube.com/watch?v=3BFsdRWXTxc)
 - [Lưu mật khẩu kiểu này là lộ hết! Password hashing là gì? #shorts](https://www.youtube.com/shorts/GDVV9xSbKYc)
 - [Authentication và Authorization khác gì nhau? #thanhit #code #laptrinh #backend](https://www.youtube.com/shorts/pwWEI0lj-IM)
 - [SQL hay NoSQL #thanhit #code #laptrinh #backend](https://www.youtube.com/shorts/DUkszZm0Mw8)
 - [Các response code HTTP phổ biến #thanhit #code #laptrinh #backend](https://www.youtube.com/shorts/SQRifHnQEhU)
-- [Các loại HTTP methods #thanhit #code #laptrinh #backend](https://www.youtube.com/shorts/kAwrehhXF-c)
 <!-- YOUTUBE:END -->
 
 ---
