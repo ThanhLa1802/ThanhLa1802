@@ -60,11 +60,11 @@ local inference with llama.cpp/Ollama, RAG pipelines, and shipping things that a
 ### 📺 YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Vì sao database chậm? Index, N+1, Transaction, khoá dòng | Backend dễ hiểu #3](https://www.youtube.com/watch?v=UDBJOt1ptBw)
 - [Lộ trình học Backend: Cache, Queue, Deploy, Scale theo thứ tự | Backend dễ hiểu #2](https://www.youtube.com/watch?v=3BFsdRWXTxc)
 - [Lưu mật khẩu kiểu này là lộ hết! Password hashing là gì? #shorts](https://www.youtube.com/shorts/GDVV9xSbKYc)
 - [Authentication và Authorization khác gì nhau? #backend](https://www.youtube.com/shorts/pwWEI0lj-IM)
 - [SQL hay NoSQL: nên chọn cái nào? #backend](https://www.youtube.com/shorts/DUkszZm0Mw8)
-- [HTTP status code hay gặp: 200, 401, 403, 404, 500 #backend](https://www.youtube.com/shorts/SQRifHnQEhU)
 <!-- YOUTUBE:END -->
 
 ---
