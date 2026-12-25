@@ -60,11 +60,11 @@ local inference with llama.cpp/Ollama, RAG pipelines, and shipping things that a
 ### 📺 YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [ChatGPT chỉ đang chơi trò đoán chữ? | LLM dễ hiểu #1 #Shorts](https://www.youtube.com/shorts/x4Mv1syJT6c)
 - [Session, Cookie, JWT, OAuth: đăng nhập hoạt động ra sao? | Backend dễ hiểu #4](https://www.youtube.com/watch?v=RNGHJxJE7Ho)
 - [Vì sao database chậm? Index, N+1, Transaction, khoá dòng | Backend dễ hiểu #3](https://www.youtube.com/watch?v=UDBJOt1ptBw)
 - [Lộ trình học Backend: Cache, Queue, Deploy, Scale theo thứ tự | Backend dễ hiểu #2](https://www.youtube.com/watch?v=3BFsdRWXTxc)
 - [Lưu mật khẩu kiểu này là lộ hết! Password hashing là gì? #shorts](https://www.youtube.com/shorts/GDVV9xSbKYc)
-- [Authentication và Authorization khác gì nhau? #backend](https://www.youtube.com/shorts/pwWEI0lj-IM)
 <!-- YOUTUBE:END -->
 
 ---
