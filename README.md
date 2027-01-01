@@ -60,11 +60,11 @@ local inference with llama.cpp/Ollama, RAG pipelines, and shipping things that a
 ### 📺 YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [AI không hề nhớ bạn? | LLM dễ hiểu #5 #Shorts](https://www.youtube.com/shorts/p5tJpFdmJ4Y)
 - [Vì sao chat lâu thì ChatGPT quên? Token, embedding, context window](https://www.youtube.com/watch?v=Ey5XYYk9SOU)
 - [Hỏi hai lần, sao AI trả lời hai kiểu? | LLM dễ hiểu #4 #Shorts](https://www.youtube.com/shorts/RD66L7TPr6c)
 - [Thiết kế API cho đúng: 5 điều backend hay làm sai | Backend dễ hiểu #5](https://www.youtube.com/watch?v=rVjUtIyUdcI)
 - [Vì sao ChatGPT trả lời từng chữ một? #Shorts](https://www.youtube.com/shorts/xZs_Dm5oS1I)
-- [Vì sao AI từng đếm sai chữ r trong strawberry? #Shorts](https://www.youtube.com/shorts/PmplKP-zP94)
 <!-- YOUTUBE:END -->
 
 ---
